@@ -1,13 +1,18 @@
-# Raw source datasets — do not upload
-data/raw/
 
+# All downloaded source data, extracted datasets, and generated data
+data/
 
-# Python environments
+# Python virtual environments
 .venv/
 .venv-test/
+.venv-repro/
 venv/
+env/
+
+# Python cache and compiled files
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
@@ -19,3 +24,7 @@ __pycache__/
 
 # macOS metadata
 .DS_Store
+
+# Editor and operating-system temporary files
+*.swp
+*.swo
