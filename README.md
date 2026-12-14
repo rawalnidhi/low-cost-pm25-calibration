@@ -37,6 +37,7 @@ The results indicate that including relative humidity improved overall holdout p
 
 ![Holdout MAE comparison between simple and humidity-aware calibration](reports/figures/dataset_a_executive_mae_comparison.png)
 
+
 ### Dataset B: Hourly Wildfire-Smoke Adjustment Evaluation
 
 The hourly dataset contains existing adjustment outputs for six configurations (A–F), evaluated using LOBD and LOSO withholding approaches.
