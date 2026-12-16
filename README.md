@@ -4,9 +4,9 @@ An evaluation of low-cost PurpleAir PM2.5 measurements against U.S. Environmenta
 
 ## Research Question
 
-**How much does calibration improve agreement between low-cost PurpleAir sensors and reference monitors, and does that improvement hold under wildfire-smoke conditions?**
+**Can including relative humidity improve the calibration accuracy of low-cost PurpleAir PM2.5 measurements at previously unseen monitoring sites?**
 
-This project examines two EPA datasets with different time scales and analytical purposes. They are analyzed separately to distinguish independently trained calibration models from the evaluation of previously supplied adjustment configurations.
+This project evaluates whether adding relative humidity to a simple linear calibration model improves agreement with EPA reference-monitor measurements. A separate analysis evaluates six existing adjustment configurations using hourly wildfire-smoke data. This secondary analysis provides context on adjustment performance under smoke conditions but does not directly validate the humidity-aware model developed in this project.
 
 ## Project Overview
 
